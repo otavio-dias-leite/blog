@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <filter id="blue-glow" x="-80%" y="-80%" width="260%" height="260%">
+    <filter id="red-glow" x="-80%" y="-80%" width="260%" height="260%">
       <feGaussianBlur stdDeviation="3.2" result="blur"/>
-      <feFlood flood-color="#168bff" flood-opacity="0.95"/>
+      <feFlood flood-color="#e53935" flood-opacity="0.9"/>
       <feComposite in2="blur" operator="in"/>
       <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   <rect width="64" height="64" rx="11" fill="#050505"/>
-  <path d="M36.5 5 13 35h15l-2 24 25-33H35l1.5-21Z" fill="#168bff" stroke="#8bd0ff" stroke-width="1.5" stroke-linejoin="round" filter="url(#blue-glow)"/>
+  <path d="M20 28v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#ff625e" stroke-width="5" stroke-linecap="round" filter="url(#red-glow)"/>
+  <rect x="13" y="27" width="38" height="31" rx="5" fill="#e53935" stroke="#ff8a85" stroke-width="1.5" filter="url(#red-glow)"/>
+  <circle cx="32" cy="40" r="3.5" fill="#160607"/>
+  <path d="M32 43v6" stroke="#160607" stroke-width="3" stroke-linecap="round"/>
 </svg>
