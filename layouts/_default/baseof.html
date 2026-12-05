@@ -3,11 +3,11 @@
 <head>{{ partial "head.html" . }}</head>
 <body>
 <header class="site-header">
-  <a class="brand" href="{{ .Site.Home.RelPermalink }}"><svg class="lock-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><filter id="lock-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.5" result="blur"/><feFlood flood-color="#e53935" flood-opacity=".9"/><feComposite in2="blur" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path d="M10 14V9a6 6 0 0 1 12 0v5" fill="none" stroke="#ff625e" stroke-width="2.8" stroke-linecap="round" filter="url(#lock-glow)"/><rect x="6" y="13" width="20" height="17" rx="3" fill="#e53935" stroke="#ff8a85" stroke-width=".8" filter="url(#lock-glow)"/><circle cx="16" cy="20" r="1.8" fill="#160607"/><path d="M16 22v3" stroke="#160607" stroke-width="1.8" stroke-linecap="round"/></svg><span>OTÁVIO DIAS LEITE <small>BLOG</small></span></a>
+  <a class="brand" href="{{ .Site.Home.RelPermalink }}"><svg class="bolt-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M18.8 2.5 7.2 18h7.2l-1.1 11.5L25 13.8h-7.1l.9-11.3Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width=".8"/></svg><span>OTÁVIO DIAS LEITE <small>BLOG</small></span></a>
   <a class="site-nav-link" href="{{ site.Params.portfolioURL }}">PORTFÓLIO <span aria-hidden="true">↗</span></a>
 </header>
 <main>{{ block "main" . }}{{ end }}</main>
-<footer class="site-footer"><span>© {{ now.Year }} Otávio Dias Leite</span><span class="footer-disclaimer">Este site é um teste simples que utiliza IAs generativas, desenvolvido para fins de estudo.</span><nav class="footer-links" aria-label="Links institucionais"><a href="{{ "disclaimer/" | relURL }}">DISCLAIMER</a><a href="https://github.com/otavio-dias-leite/blog" target="_blank" rel="noopener noreferrer">REPO BLOG ↗</a><a href="https://github.com/otavio-dias-leite/portfolio" target="_blank" rel="noopener noreferrer">REPO PORTFOLIO ↗</a></nav></footer>
+<footer class="site-footer"><span>© {{ now.Year }} Otávio Dias Leite</span><span class="footer-disclaimer">Conteúdo técnico e registros de projetos.</span><nav class="footer-links" aria-label="Links institucionais"><a href="{{ "disclaimer/" | relURL }}">DISCLAIMER</a><a href="https://github.com/otavio-dias-leite/blog" target="_blank" rel="noopener noreferrer">REPO BLOG ↗</a><a href="https://github.com/otavio-dias-leite/portfolio" target="_blank" rel="noopener noreferrer">REPO PORTFOLIO ↗</a></nav></footer>
 <div id="google_translate_element" aria-hidden="true"></div>
 </body>
 </html>
