@@ -1,12 +1,12 @@
 baseURL="https://otavio-dias-leite.github.io/blog/"
 languageCode="pt-br"
-title="Otávio Dias Leite — Blog"
+title="Otávio Dias Leite — InfoSec"
 enableRobotsTXT=true
 [pagination]
 pagerSize=8
 [permalinks]
 posts="/:slug/"
 [params]
-description="Anotações e experimentos sobre sistemas embarcados, IoT, hardware, computação e desenvolvimento assistido por IA."
+description="Anotações e laboratórios de estudo sobre segurança da informação, redes, Linux, sistemas e programação."
 author="Otávio Dias Leite"
 portfolioURL="https://otavio-dias-leite.github.io/portfolio/"
