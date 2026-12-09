@@ -114,3 +114,55 @@ footer a,.footer-links a{color:#bdbdbd!important}
 @media(max-width:650px){
   .lock-icon{width:16px!important;height:16px!important;flex-basis:16px!important}
 }
+
+
+/* PIXEL ART EDITION — black / crimson */
+:root{
+  --pixel-red:#e53935;
+  --pixel-hot:#ff625e;
+  --pixel-line:rgba(229,57,53,.13);
+  --pixel-shadow:#000;
+}
+body:before{
+  background-image:
+    linear-gradient(var(--pixel-line) 1px,transparent 1px),
+    linear-gradient(90deg,var(--pixel-line) 1px,transparent 1px),
+    linear-gradient(rgba(229,57,53,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(229,57,53,.045) 1px,transparent 1px)!important;
+  background-size:16px 16px,16px 16px,64px 64px,64px 64px!important;
+  image-rendering:pixelated;
+}
+.lock-icon{
+  width:26px!important;height:26px!important;flex:0 0 26px!important;
+  color:var(--pixel-red)!important;
+  filter:drop-shadow(2px 2px 0 #000) drop-shadow(0 0 5px rgba(229,57,53,.42))!important;
+  shape-rendering:crispEdges;
+}
+.brand,.logo{gap:11px!important}
+.brand>span,.logo-title{gap:8px!important}
+.post-card,.project-card,.education-item,.hero-aside,.contact-action,
+.primary-link,.site-nav-link,.back-link,.article-end a,.detail .back-link{
+  border-radius:0!important;
+  box-shadow:4px 4px 0 #000,5px 5px 0 rgba(229,57,53,.30)!important;
+}
+.post-card:before,.project-card:before{
+  width:4px!important;
+  background:repeating-linear-gradient(180deg,#ff625e 0 8px,#e53935 8px 16px,#791c22 16px 20px)!important;
+}
+.post-card:hover,.post-card:focus-visible,.project-card:hover,.project-card:focus-visible,
+.education-item:hover,.contact-action:hover,.primary-link:hover,.site-nav-link:hover{
+  transform:translate(-2px,-2px)!important;
+  box-shadow:6px 6px 0 #000,7px 7px 0 rgba(229,57,53,.42)!important;
+}
+.section-head h1,.article-header h1,.hero h1,.detail h1,
+.section-heading h2,.contact-section h2{
+  text-shadow:3px 3px 0 #000,4px 4px 0 rgba(229,57,53,.22)!important;
+}
+.eyebrow,.section-kicker,.section-heading>span,.item-type,.post-meta,
+.project-topline,.site-nav-link,.back-link,.article-end a{
+  letter-spacing:.08em!important;
+}
+::selection{background:var(--pixel-red)!important;color:#fff!important}
+@media(max-width:650px){
+  .lock-icon{width:25px!important;height:25px!important;flex-basis:25px!important}
+}
