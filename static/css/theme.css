@@ -102,3 +102,15 @@ footer a,.footer-links a{color:#bdbdbd!important}
 .footer-links a:hover{color:#ff625e!important}
 :focus-visible{outline-color:#ff625e!important}
 ::selection{background:rgba(229,57,53,.32);color:#fff}
+
+
+/* Ajuste fino da marca: cadeado proporcional ao nome */
+.lock-icon{
+  width:16px!important;
+  height:16px!important;
+  flex:0 0 16px!important;
+  filter:drop-shadow(0 0 5px rgba(229,57,53,.42))!important;
+}
+@media(max-width:650px){
+  .lock-icon{width:16px!important;height:16px!important;flex-basis:16px!important}
+}
