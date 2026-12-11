@@ -300,3 +300,20 @@ body:before{
     linear-gradient(90deg,rgba(180,180,180,.035) 1px,transparent 1px)!important;
   background-size:32px 32px!important;
 }
+
+/* GRID FIX — keep the grid above the body background and below page content */
+body{position:relative;isolation:isolate}
+body:before{
+  content:""!important;
+  position:fixed!important;
+  inset:0!important;
+  z-index:0!important;
+  pointer-events:none!important;
+  background-image:
+    linear-gradient(rgba(190,190,198,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(190,190,198,.055) 1px,transparent 1px)!important;
+  background-size:32px 32px!important;
+  mask-image:none!important;
+  opacity:1!important;
+}
+body>*{position:relative;z-index:1}
