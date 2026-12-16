@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap");
 :root{color-scheme:dark;--bg:#050505;--surface:#101010;--surface-2:#151515;--line:#252a32;--text:#f2f4f7;--muted:#9ba3ad;--blue:#168bff;--blue-bright:#58adff;--font:"Inter",sans-serif;--display:"Orbitron",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:#050505}
 body{margin:0;min-height:100vh;color:var(--text);font:14px/1.85 var(--font);background:radial-gradient(ellipse at 15% -15%,rgba(22,139,255,.10),transparent 42%),linear-gradient(145deg,#050505,#090a0c 58%,#050505);background-attachment:fixed;-webkit-font-smoothing:antialiased}
@@ -320,7 +320,7 @@ body>*{position:relative;z-index:1}
 
 
 /* PIXEL ART REDESIGN — black / crimson */
-@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
 :root{
   --pixel-bg:#070707;
   --pixel-panel:#111;
