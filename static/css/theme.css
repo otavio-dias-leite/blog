@@ -1,4 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap");
+500;600;700&family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap");
 :root{color-scheme:dark;--bg:#050505;--surface:#101010;--surface-2:#151515;--line:#252a32;--text:#f2f4f7;--muted:#9ba3ad;--blue:#168bff;--blue-bright:#58adff;--font:"Inter",sans-serif;--display:"Orbitron",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:#050505}
 body{margin:0;min-height:100vh;color:var(--text);font:14px/1.85 var(--font);background:radial-gradient(ellipse at 15% -15%,rgba(22,139,255,.10),transparent 42%),linear-gradient(145deg,#050505,#090a0c 58%,#050505);background-attachment:fixed;-webkit-font-smoothing:antialiased}
@@ -421,3 +422,32 @@ a{ text-decoration-thickness:2px;text-underline-offset:4px }
 @media(prefers-reduced-motion:reduce){
   .post-card,.project-card,.education-item,.contact-action,.primary-link,.site-nav-link{transition:none!important}
 }
+
+
+/* PIXEL TYPOGRAPHY LOCK — every text role uses a pixel typeface */
+:root{
+  --font:"Pixelify Sans",monospace;
+  --display:"Press Start 2P",monospace;
+  --pixel-ui:"Silkscreen",monospace;
+}
+html,body{font-family:"Pixelify Sans",monospace!important}
+html body *:not(svg):not(path){
+  font-family:"Pixelify Sans",monospace!important;
+  font-synthesis:none;
+}
+html body *:not(svg):not(path):is(h1,h2,h3,h4,h5,h6){
+  font-family:"Press Start 2P",monospace!important;
+  font-weight:400!important;
+  letter-spacing:0!important;
+  font-synthesis:none!important;
+}
+html body *:not(svg):not(path):is(code,pre,kbd,samp){
+  font-family:"Silkscreen",monospace!important;
+}
+html body *:not(svg):not(path):is(.brand,.logo,.logo-title,.brand small,.logo-title small,
+.section-kicker,.eyebrow,.section-heading>span,.post-meta,.project-topline,.item-type,
+.site-nav-link,.back-link,.article-end a,.footer-links a){
+  font-family:"Silkscreen",monospace!important;
+  font-synthesis:none!important;
+}
+input,textarea,select,button{font-family:"Pixelify Sans",monospace!important}
