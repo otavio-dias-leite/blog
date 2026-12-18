@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+/* Typography system: Orbitron for display, JetBrains Mono for reading and UI */
+:root {
+  --font: "JetBrains Mono", monospace;
+  --display: "Orbitron", sans-serif;
+}
+html, body {
+  font-family: "JetBrains Mono", monospace !important;
+}
+body *:not(svg):not(path):not(i) {
+  font-family: "JetBrains Mono", monospace !important;
+  font-synthesis: none;
+}
+h1, h2, h3, h4, h5, h6,
+.brand, .logo, .logo-title, .brand small, .logo-title small,
+nav a, .site-nav-link, .section-kicker, .section-heading > span,
+.eyebrow, .aside-label, .hero-index, .item-type, .project-topline,
+.post-meta, .back-link, .article-end a, .primary-link,
+.contact-action-copy strong, .site-footer, footer {
+  font-family: "Orbitron", sans-serif !important;
+  font-synthesis: none;
+}
+p, li, .lead, .intro, .post-excerpt, .article-content, .detail-content,
+.education-item p, .project-description, .contact-heading > p,
+.contact-action-copy small, input, textarea, select, button {
+  font-family: "JetBrains Mono", monospace !important;
+}
+code, pre, kbd, samp {
+  font-family: "JetBrains Mono", monospace !important;
+}
